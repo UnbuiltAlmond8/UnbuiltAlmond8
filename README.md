@@ -10,7 +10,7 @@ I am UnbuiltAlmond8, a male software developer who is interested in astronomy, t
 - PHPKoboDeobfuscator - A deobfuscator for PHPKobo, building upon the work of the creator of deobfuscate.io to crack the entire suite in milliseconds.
 - DosndysWorld - A terminal-based game based off of Dandy's World. Simplistic, but configurable. Not affiliated with Qwel.
 - AlmondOS - A Scratch OS with various features and has its own terms of service that is integrated across my entire project ecosystem, extending to Eima Jolum and my friend Logy. Includes proprietary AlmondGuard anti-bot system.
-- JolumOS - The operating system for Eima Jolum, based on ProtonOS.
+- JolumOS - The operating system for Eima Jolum, based on AlmondOS.
 - Story of Eima Jolum - A 72 page long book about Eima Jolum. Available for free and open source on Scribd and as a direct download on Eima Jolum's website (see [@EimaJolum](https://github.com/EimaJolum) for details).
 - UnbuiltAlmond8's API - My own API, hosted on Cloudflare Workers. See the Google Sites for the URL and other projects.
 
